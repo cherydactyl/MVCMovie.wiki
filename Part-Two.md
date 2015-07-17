@@ -2,7 +2,7 @@
 
 Following introductory MVC tutorial found at http://www.asp.net/mvc/overview/getting-started/introduction/adding-a-controller
 
-# Lab Questions
+### Lab Questions
 
 **Q1:** Explain the Default route in an MVC application (controller, action, id).  Give an example controller name, action name, and parameter.
 
@@ -16,4 +16,4 @@ Following introductory MVC tutorial found at http://www.asp.net/mvc/overview/get
 
 **Q3:** What are two different ways to reach action methods with two or more parameters?  Describe how you would use each.
 
-**A3:** First, the ASP.NET MVC model binding system will map any named parameters that are identified in the address bar as query strings into those of the method.  A '?' is used to separate parameters from the rest of the URL, and ampersands ('&') separate each named parameter when there are more than one.  Secondly, parameters can be passed as route data.  This requires that the application has a route specification template that defines the order in which parameters are specified.
+**A3:** First, the ASP.NET MVC model binding system will map any named parameters that are identified in the address bar as query strings into those of the method.  A '?' is used to separate parameters from the rest of the URL, and ampersands ('&') separate each named parameter when there is more than one.  Secondly, parameters can be passed as route data.  This requires that the application has a route specification template that defines the order in which parameters are specified.
