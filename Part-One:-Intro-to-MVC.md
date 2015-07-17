@@ -1,4 +1,3 @@
-## Part One: Intro to MVC
 Following introductory MVC tutorial found at http://www.asp.net/mvc/overview/getting-started/introduction/getting-started
 
 ### Lab Questions:
