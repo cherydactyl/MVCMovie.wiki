@@ -1,4 +1,3 @@
-## Part Three: Adding A View
 Go to the next section of the MVC tutorial project on a movie database, to add a view and explore Razor syntax.  This section of the tutorial is found at http://www.asp.net/mvc/overview/getting-started/introduction/adding-a-view
 
 ### Lab Questions:
