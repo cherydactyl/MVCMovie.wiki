@@ -1,5 +1,7 @@
 # Welcome to the MVCMovie wiki!
 
-[Part One: Intro to MVC](https://github.com/cherydactyl/MVCMovie/wiki/Part-One)
+[Part One: Intro to MVC](https://github.com/cherydactyl/MVCMovie/wiki/Part-One:-Intro-to-MVC)
 
-[Part Two: Adding a Controller](https://github.com/cherydactyl/MVCMovie/wiki/Part-Two)
+[Part Two: Adding a Controller](https://github.com/cherydactyl/MVCMovie/wiki/Part-One:-Intro-to-MVC)
+
+[Part Three: Adding a View](https://github.com/cherydactyl/MVCMovie/wiki/Part-Three:-Adding-A-View)
