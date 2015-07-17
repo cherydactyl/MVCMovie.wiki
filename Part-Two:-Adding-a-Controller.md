@@ -1,5 +1,3 @@
-## Part Two: Adding a Controller
-
 Following introductory MVC tutorial found at http://www.asp.net/mvc/overview/getting-started/introduction/adding-a-controller
 
 ### Lab Questions
