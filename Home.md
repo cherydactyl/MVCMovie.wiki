@@ -5,3 +5,5 @@
 [Part Two: Adding a Controller](https://github.com/cherydactyl/MVCMovie/wiki/Part-One:-Intro-to-MVC)
 
 [Part Three: Adding a View](https://github.com/cherydactyl/MVCMovie/wiki/Part-Three:-Adding-A-View)
+
+[Part Four: Adding a Model]
