@@ -3,7 +3,7 @@ Go to the next section of the MVC tutorial project on a movie database, to add a
 ### Lab Questions:
 **Q1:** What is a shared view? Which shared view are you using in your application?
 
-**A1:** A shared view is a kind of template, and it includes elements that appear throughout the application site.  This application uses Views>Shared>_Layout.cshtml as its shared template.
+**A1:** A shared view is a kind of template, and it includes elements that appear throughout the application site.  This application uses Views>Shared>_Layout.cshtml as its shared view.
 
 **Q2:** What is the ViewBag?
 
