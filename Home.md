@@ -6,4 +6,4 @@
 
 [Part Three: Adding a View](https://github.com/cherydactyl/MVCMovie/wiki/Part-Three:-Adding-A-View)
 
-[Part Four: Adding a Model](https://github.com/cherydactyl/MVCMovie/wiki/Part-Three:-Adding-A-Model)
+[Part Four: Adding a Model](https://github.com/cherydactyl/MVCMovie/wiki/Part-Four:-Adding-A-Model)
