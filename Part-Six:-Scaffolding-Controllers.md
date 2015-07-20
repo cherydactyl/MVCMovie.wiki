@@ -12,4 +12,4 @@ Go to the next section of the MVC tutorial project, to work through accessing th
 
 **Q3:** In what folder is your database stored?
 
-**A3:** 
+**A3:** According to the tutorial, "Typically, LocalDB database files are kept in the App_Data folder of a web project." 
