@@ -8,7 +8,7 @@ Go to the next section of the MVC tutorial project, to add a class Movie and ano
 
 **Q2:** Where are ConnectionStrings stored?
 
-**A2:** They are declared in the <connectionStrings> section of the <configuration> found in the project Web.config file.
+**A2:** They are declared in the \<connectionStrings\> section of the \<configuration\> found in the project Web.config file.
 
 **Q3:** What is the format for a connection string?
 
