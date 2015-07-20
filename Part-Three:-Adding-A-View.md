@@ -11,5 +11,5 @@ Go to the next section of the MVC tutorial project on a movie database, to add a
 
 **Q3:** What does the @Html directive do?  What does the ActionLink method generate in your page? 
 
-**A2:** It is the directive that instructs that HTML code specified by views to actually be generated and passed back, connecting ActionLink objects to the template(s) in which they are rendered.  The methods are those that specify what HTML code gets generated.
+**A2:** It is the directive that instructs that HTML code specified by views to actually be generated and passed back, using the ActionLink method object.  The method returns the HTML code as generated.
 
