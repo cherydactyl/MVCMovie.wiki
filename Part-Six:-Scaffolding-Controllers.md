@@ -2,10 +2,14 @@ Go to the next section of the MVC tutorial project, to work through accessing th
 
 ### Lab Questions:
 
-**Q1:** 
+**Q1:** What file handles validation for numbers in this application?
 
 **A1:** 
 
-**Q2:** 
+**Q2:** What is the Razor directive to repeat each movie?
 
 **A2:** 
+
+**Q3:** In what folder is your database stored?
+
+**A3:** 
