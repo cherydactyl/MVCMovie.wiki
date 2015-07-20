@@ -9,3 +9,5 @@
 [Part Four: Adding a Model](https://github.com/cherydactyl/MVCMovie/wiki/Part-Four:-Adding-A-Model)
 
 [Part Five: Configuring Databases](https://github.com/cherydactyl/MVCMovie/wiki/Part-Five:-Configuring-Databases)
+
+[Part Six: Scaffolding Controllers](https://github.com/cherydactyl/MVCMovie/wiki/Part-Six:-Scaffolding-Controllers)
