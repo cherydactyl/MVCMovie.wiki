@@ -10,6 +10,7 @@ Go to the next section of the MVC tutorial project, to work through accessing th
 >date formats, you must include globalize.js and your specific cultures/globalize.cultures.js file
 >(from https://github.com/jquery/globalize ) and JavaScript to use Globalize.parseFloat. I'll show
 >how to do this in the next tutorial. For now, just enter whole numbers like 10."
+
 it seems that ultimately validation is handled at by jQuery, as the mediator of the web form.
 
 **Q2:** What is the Razor directive to repeat each movie?
