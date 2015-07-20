@@ -4,7 +4,7 @@ http://www.asp.net/mvc/overview/getting-started/introduction/adding-a-model
 ### Lab Questions:
 **Q1:** What is DBContext, and what is indicated by DbSet\<Movie\>? (Use C# names "generics" and "collections.")
 
-**A1:** MovieDBContext is set up during the tutorial as a new that is a child of (inherits from) the class DbContext, from the System.Data.Entity library.  Inside the MovieDbContext class definition, DbSet<Movie> is used to define the types of the property Movies, and that the objects that this collection class will hold will be of the generic type Movie.
+**A1:** MovieDBContext is set up during the tutorial as a child of (inherits from) the class DbContext, from the System.Data.Entity library.  Inside the MovieDbContext class definition, DbSet\<Movie\> is used to define the types of the property Movies, and that the objects that this collection class will hold will be of the generic type Movie.
 
 **Q2:** What is the {get; set;} syntax and what does it do?
 
