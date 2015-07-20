@@ -2,7 +2,7 @@ Go to the next section of the MVC tutorial project, to add a model. This section
 http://www.asp.net/mvc/overview/getting-started/introduction/adding-a-model
 
 ### Lab Questions:
-**Q1:** What is DBContext<Movie>? (Use C# names "generics" and "collections.")
+**Q1:** What is DBContext, and what is indicated by DbSet\<Movie\>? (Use C# names "generics" and "collections.")
 
 **A1:** MovieDBContext is set up during the tutorial as a new that is a child of (inherits from) the class DbContext, from the System.Data.Entity library.  Inside the MovieDbContext class definition, DbSet<Movie> is used to define the types of the property Movies, and that the objects that this collection class will hold will be of the generic type Movie.
 
