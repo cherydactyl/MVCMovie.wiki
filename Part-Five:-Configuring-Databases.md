@@ -1,4 +1,4 @@
-Go to the next section of the MVC tutorial project, to add a model. This section of the tutorial is found at http://www.asp.net/mvc/overview/getting-started/introduction/creating-a-connection-string
+Go to the next section of the MVC tutorial project, to add a class Movie and another to contain the database context to store the movies. This section of the tutorial is found at http://www.asp.net/mvc/overview/getting-started/introduction/creating-a-connection-string
 
 ### Lab Questions:
 
