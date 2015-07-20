@@ -7,7 +7,7 @@ Go to the next section of the MVC tutorial project on a movie database, to add a
 
 **Q2:** What is the ViewBag?
 
-**A2:** It is a dynamic container object for parameters and other information to be passed within the application. The dynamic property allows it to hold a diverse collection of items (objects). 
+**A2:** It is a dynamic container object for parameters and other information to be passed within the application. It can hold a diverse collection of items (objects). 
 
 **Q3:** What does the @Html directive do?  What does the ActionLink method generate in your page? 
 
