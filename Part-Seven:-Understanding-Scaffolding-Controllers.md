@@ -26,6 +26,6 @@ declares how the table field's header labels for the list of Movies will look.
 
 declares how problems detected with validation are handled and the validation problem messages, e.g. "The field Price must be a number." when something other than a number is entered in the Price field of the edit web form.
 
-    @Html.AntiForgeryToken(_
+    @Html.AntiForgeryToken()
 
 When paired with "[ValidateAntiForgeryToken]" in the controller method dweclarations, is used to prevent to help protect an application against cross-site request forgery.
