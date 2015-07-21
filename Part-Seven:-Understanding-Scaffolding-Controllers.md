@@ -15,13 +15,17 @@ Go to the next section of the MVC tutorial project, to improve the creation date
 **A3:** Razor directives ("helpers") used in this project include:
 
 **@Html.EditorFor(model => model.Title, new { htmlAttributes = new { @class = "form-control" } })**
+
 declares use of a new instance of form-control htmlAttributes to control editing within the web form.
 
 **@Html.LabelFor(model => model.<field>, htmlAttributes: new { @class = "control-label col-md-2" })**
+
 declares how the table field's header labels for the list of Movies will look.
 
 **@Html.ValidationMessageFor(model => model.Title, "", new { @class = "text-danger" })**
+
 declares how problems detected with validation are handled and the validation problem messages, e.g. "The field Price must be a number." when something other than a number is entered in the Price field of the edit web form.
 
 **@Html.AntiForgeryToken()**
+
 When paired with "[ValidateAntiForgeryToken]" in the controller method dweclarations, is used to prevent to help protect an application against cross-site request forgery.
