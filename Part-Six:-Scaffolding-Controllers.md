@@ -8,7 +8,7 @@ Go to the next section of the MVC tutorial project, to work through accessing th
 
 **Q2:** What is the Razor directive to repeat each movie?
 
-**A2:** "@foreach (var item in Model) {...}" which iterates over all of the Movies in the Model.
+**A2:** "@foreach (var item in Model) {...}" which iterates over all of the Movies in the Model.  This is found inside the Movies\Index view.
 
 **Q3:** In what folder is your database stored?
 
