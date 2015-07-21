@@ -28,4 +28,4 @@ declares how problems detected with validation are handled and the validation pr
 
     @Html.AntiForgeryToken()
 
-When paired with "[ValidateAntiForgeryToken]" in the controller method dweclarations, is used to prevent to help protect an application against cross-site request forgery.
+When paired with "[ValidateAntiForgeryToken]" in the controller method declarations, is used to prevent to help protect an application against cross-site request forgery.
