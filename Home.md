@@ -11,3 +11,5 @@
 [Part Five: Configuring Databases](https://github.com/cherydactyl/MVCMovie/wiki/Part-Five:-Configuring-Databases)
 
 [Part Six: Scaffolding Controllers](https://github.com/cherydactyl/MVCMovie/wiki/Part-Six:-Scaffolding-Controllers)
+
+[Part Seven: Understanding Scaffolding Controllers](https://github.com/cherydactyl/MVCMovie/wiki/Part-Seven:-Understanding-Scaffolding-Controllers)
