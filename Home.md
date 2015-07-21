@@ -16,7 +16,7 @@ This MVCMovie project follows the **Getting Started with ASP.NET MVC 5** tutoria
 
 [Part Seven: Understanding Scaffolding Controllers](https://github.com/cherydactyl/MVCMovie/wiki/Part-Seven:-Understanding-Scaffolding-Controllers)
 
-[Part Eight: Adding Search](https://github.com/cherydactyl/MVCMovie/wiki/Part-Six:-Adding-Search)
+[Part Eight: Adding Search](https://github.com/cherydactyl/MVCMovie/wiki/Part-Eight:-Adding-Search)
 
 [Part Nine: Migrations and Seeding](https://github.com/cherydactyl/MVCMovie/wiki/Part-Nine:-Migrations-and-Seeding)
 
