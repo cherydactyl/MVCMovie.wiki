@@ -4,7 +4,7 @@ Go to the next section of the MVC tutorial project, to work through accessing th
 
 **Q1:** What file handles validation for numbers in this application?
 
-**A1:** The new controller's actions methods that take and use input from the user (Create and Edit) check to see if the model state is valid using the boolean property ModelState.IsValid.  This property of the model is set to true when the requirements of the model's associated class, in this case Movies, are met.  The Views called by the Create and Edit methods in the controller each generate HTML to validate the forms, and ultimately that validation is provided by a jQuery plugin, as the file jquery.validate.js and documented at http://docs.jquery.com/Plugins/Validation/Methods/number .
+**A1:** The new controller's actions methods that take and use input from the user (Create and Edit) check to see if the model state is valid using the Boolean property ModelState.IsValid.  This property of the model is set to true when the requirements of the model's associated class, in this case Movies, are met.  The Views called by the Create and Edit methods in the controller each generate and validate the forms, and ultimately that validation is provided by a jQuery plugin, found in the file jquery.validate.js and documented at http://docs.jquery.com/Plugins/Validation/Methods/number .
 
 **Q2:** What is the Razor directive to repeat each movie?
 
