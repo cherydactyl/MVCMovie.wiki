@@ -1,6 +1,6 @@
 Go to the next section of the MVC tutorial project, about attributes. This section of the tutorial is found at http://www.asp.net/mvc/overview/getting-started/introduction/examining-the-edit-methods-and-edit-view
 
-Lab Questions:
+###Lab Questions:
 
 **Q1:** Which HTTP verb is used to load the Edit form?
 
