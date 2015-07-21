@@ -12,20 +12,20 @@ Go to the next section of the MVC tutorial project, to improve the creation date
 
 **Q3:** Name 4 Razor directives that can help build a form to edit an item in your model.  Describe what each of them do.
 
-**A3:** Razor directives ("helpers") used in this project include:
+**A3:** Razor directives used in this project's Edit view include:
 
-_@Html.EditorFor(model => model.Title, new { htmlAttributes = new { @class = "form-control" } })_
+    @Html.EditorFor(model => model.Title, new { htmlAttributes = new { @class = "form-control" } })
 
 declares use of a new instance of form-control htmlAttributes to control editing within the web form.
 
-_@Html.LabelFor(model => model.<field>, htmlAttributes: new { @class = "control-label col-md-2" })_
+    @Html.LabelFor(model => model.<field>, htmlAttributes: new { @class = "control-label col-md-2" })
 
 declares how the table field's header labels for the list of Movies will look.
 
-_@Html.ValidationMessageFor(model => model.Title, "", new { @class = "text-danger" })_
+    @Html.ValidationMessageFor(model => model.Title, "", new { @class = "text-danger" })
 
 declares how problems detected with validation are handled and the validation problem messages, e.g. "The field Price must be a number." when something other than a number is entered in the Price field of the edit web form.
 
-_@Html.AntiForgeryToken()_
+    @Html.AntiForgeryToken(_
 
 When paired with "[ValidateAntiForgeryToken]" in the controller method dweclarations, is used to prevent to help protect an application against cross-site request forgery.
