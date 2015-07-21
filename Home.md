@@ -1,5 +1,7 @@
 # Welcome to the MVCMovie wiki!
 
+This MVCMovie project follows the **Getting Started with ASP.NET MVC 5** tutorial found at http://www.asp.net/mvc/overview/getting-started/introduction/getting-started
+
 [Part One: Intro to MVC](https://github.com/cherydactyl/MVCMovie/wiki/Part-One:-Intro-to-MVC)
 
 [Part Two: Adding a Controller](https://github.com/cherydactyl/MVCMovie/wiki/Part-One:-Intro-to-MVC)
