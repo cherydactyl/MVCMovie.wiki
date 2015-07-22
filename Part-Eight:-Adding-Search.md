@@ -12,4 +12,4 @@ Go to the next section of the MVC tutorial project, to add capabilities to searc
 
 **Q3:** How does the controller know if the user just pressed search (or is looking at all the movies)?
 
-**A3:** Pressing the filter button on the page initiates a reload.  If the filter fields are empty, no apparent change occurs.  But if at the time the filter button is clicked there is new data in the filter form, it will be used when reloading (re-rendering) the index.
+**A3:** Pressing the filter button on the page initiates a reload (via the POST action at the jQuery form specification).  If the filter fields are empty, no apparent change occurs.  But if at the time the filter button is clicked there is new data in the filter form, it will be used when reloading (re-rendering) the index.
