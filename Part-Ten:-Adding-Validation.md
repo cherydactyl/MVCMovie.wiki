@@ -4,12 +4,13 @@ Lab Questions:
 
 **Q1:** What C# language feature manages validation?
 
-**A1:** 
+**A1:** System.ComponentModel.DataAnnotations: DataAnnotations provides a built-in set of validation attributes that can be applied declaratively to any class or property. By adding such annotations inside the model's base class to its member properties, the corresponding javascript/jQuery validations are created for form views, such as the Create or Edits views in this project.
 
 **Q2:** What property tells you if the model has errors or not?
 
-**A2:** 
+**A2:** ModelState.IsValid
 
 **Q3:** What Razor attributes help to generate error messages in the view?
 
-**A3:**
+**A3:** @Html.EditorFor(model =\> model.\<property\> and @Html.ValidationMessageFor(model =\> model.\<property\>)
+
