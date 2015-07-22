@@ -17,14 +17,15 @@ Go to the next section of the MVC tutorial project, to add an additional data fi
 **Q3:** What two methods must you run to migrate your database both forward and backward?
 
 **A3:** The two methods are helpfully named Up() and Down() and are members of the class created by the act of creating the migration, based on changes to the model that have been applied.  For example, in the second migration of this activity, methods are created to add or drop the new property as a column in the database.
-    public partial class AddRatingMig : DbMigration
-    {
-        public override void Up()
-        {
-            AddColumn("dbo.Movies", "Rating", c => c.String());
-        } 
-        public override void Down()
-        {
-            DropColumn("dbo.Movies", "Rating");
-        }
-    }
+
+      public partial class AddRatingMig : DbMigration
+      {
+          public override void Up()
+          {
+              AddColumn("dbo.Movies", "Rating", c => c.String());
+          } 
+          public override void Down()
+          {
+              DropColumn("dbo.Movies", "Rating");
+          }
+      }
