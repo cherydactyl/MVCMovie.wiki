@@ -10,9 +10,9 @@ Go to the next section of the MVC tutorial project, to add an additional data fi
 
 **A2:** Doing otherwise may create duplicate or conflicting data in the database.  Depending on the application, this could cause unexpected or unwanted results because of the duplicated data.  Depending on the form of the migration, duplicate data may cause errors in the migration, for example
 
-    This code assumes that titles are unique. If you manually add a duplicate title, you'll get the following
-    exception the next time you perform a migration. 
-         Sequence contains more than one element
+    This code assumes that titles are unique. If you manually add a duplicate title,
+    you'll get the following exception the next time you perform a migration. 
+            Sequence contains more than one element
 
 **Q3:** What two methods must you run to migrate your database both forward and backward?
 
