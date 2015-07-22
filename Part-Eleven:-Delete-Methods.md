@@ -12,4 +12,4 @@ Go to the next section of the MVC tutorial project, in which we will look more c
 
 **Q3:** How do you create and Action Method whose name does not match the Action URL?
 
-**A3:** By using a lable declaration of the type above ([HttpPost, ActionName("<actionName>")]), an action can be (re)directed to a method who's name does not itself match the name of the action.
+**A3:** By using a lable declaration of the type above ([HttpPost, ActionName("\<actionName\>")]), an action can be (re)directed to a method who's name does not itself match the name of the action.
