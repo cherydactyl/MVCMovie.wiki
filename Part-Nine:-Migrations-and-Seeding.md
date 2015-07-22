@@ -8,7 +8,7 @@ Go to the next section of the MVC tutorial project, to add an additional data fi
 
 **Q2:** Why is it important to ensure that records are added only when they do not already exist?  Under what conditions would records already exist?
 
-**A2:** Doing otherwise may create duplicate or conflicting data in the database.  Depending on the application, this could cause unexpected or unwanted results because of the duplicated data.  Depending on the form of the migration, duplicate data may even cause errors, for example:
+**A2:** Doing otherwise may create duplicate or conflicting data in the database.  Depending on the application, this could cause unexpected or unwanted results because of the duplicated data.  Duplicate data may even cause errors, for example:
 
     This code assumes that titles are unique. If you manually add a duplicate title,
     you'll get the following exception the next time you perform a migration. 
